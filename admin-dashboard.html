@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bảng điều khiển Admin</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <aside class="sidebar">
+        <div class="logo">LOGO</div>
+        <nav>
+          <a class="active" href="#">Trang chủ</a>
+          <a href="#">Người dùng</a>
+          <a href="#">Quản lý đơn</a>
+          <a href="#">Voucher</a>
+          <a href="#">Cài đặt</a>
+          <a href="/index.html">Đăng xuất</a>
+        </nav>
+      </aside>
+
+      <main>
+        <header class="topbar">
+          <div>
+            <h1>Admin Dashboard</h1>
+            <p>Giám sát doanh thu, đơn hàng và hành vi người dùng.</p>
+          </div>
+          <div class="topbar-actions">
+            <input type="search" placeholder="Tìm kiếm..." />
+            <button>+ Tạo báo cáo</button>
+          </div>
+        </header>
+
+        <section class="summary-grid">
+          <article>
+            <p>Doanh thu & Chi phí</p>
+            <h3>2.332.112.666đ</h3>
+            <small>+12% so với tuần trước</small>
+            <div class="spark spark-1"></div>
+          </article>
+          <article>
+            <p>Số đơn hàng</p>
+            <h3>16.5K</h3>
+            <small>+7% / tuần</small>
+            <div class="spark spark-2"></div>
+          </article>
+          <article>
+            <p>Lợi nhuận ròng</p>
+            <h3>1.232.866đ</h3>
+            <small>+4% / tuần</small>
+            <div class="spark spark-3"></div>
+          </article>
+          <article>
+            <p>Số điểm giảm giá</p>
+            <h3>16.5K</h3>
+            <small>-2% / tuần</small>
+            <div class="spark spark-4"></div>
+          </article>
+        </section>
+
+        <section class="two-column">
+          <article class="card chart">
+            <div class="card-header">
+              <div>
+                <h4>Báo cáo tổng quan</h4>
+                <small>7 ngày gần đây</small>
+              </div>
+              <button class="ghost">Xem chi tiết</button>
+            </div>
+            <div class="chart-placeholder large"></div>
+          </article>
+          <article class="card chart">
+            <div class="card-header">
+              <div>
+                <h4>Phiên truy cập</h4>
+                <small>Lượng truy cập theo khu vực</small>
+              </div>
+              <button class="ghost">Tải dữ liệu</button>
+            </div>
+            <div class="chart-placeholder medium"></div>
+            <ul class="location">
+              <li><span>TP.HCM</span><strong>32.8%</strong></li>
+              <li><span>Hà Nội</span><strong>25.5%</strong></li>
+              <li><span>Đà Nẵng</span><strong>14.2%</strong></li>
+              <li><span>Cần Thơ</span><strong>12.3%</strong></li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="three-column">
+          <article class="card">
+            <h4>Trang thái phương tiện</h4>
+            <div class="chart-placeholder small"></div>
+            <ul class="legend">
+              <li><span class="dot dot-blue"></span> Đang sử dụng</li>
+              <li><span class="dot dot-green"></span> Sẵn sàng</li>
+              <li><span class="dot dot-orange"></span> Bảo trì</li>
+            </ul>
+          </article>
+          <article class="card table-card">
+            <h4>Đăng ký thuê xe mới nhất</h4>
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Ngày</th>
+                  <th>Giá</th>
+                  <th>Hành động</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#5039</td>
+                  <td>31 Mar 2023</td>
+                  <td>12.220đ</td>
+                  <td><a href="#">Xem chi tiết</a></td>
+                </tr>
+                <tr>
+                  <td>#5037</td>
+                  <td>30 Mar 2023</td>
+                  <td>8.450đ</td>
+                  <td><a href="#">Xem chi tiết</a></td>
+                </tr>
+                <tr>
+                  <td>#5035</td>
+                  <td>28 Mar 2023</td>
+                  <td>15.900đ</td>
+                  <td><a href="#">Xem chi tiết</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+          <article class="card">
+            <h4>Tour được đặt nhiều nhất</h4>
+            <ul class="tour-list">
+              <li>
+                <strong>Xe tour đà lạt mùa thu</strong>
+                <small>1.222.222đ</small>
+              </li>
+              <li>
+                <strong>Tour xe hội an - huế</strong>
+                <small>982.000đ</small>
+              </li>
+              <li>
+                <strong>Luxury travel Phú Quốc</strong>
+                <small>1.540.000đ</small>
+              </li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
+

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng nhập & Đăng ký </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="card-wrapper">
+        <div class="auth-card user-card active show-login" id="userCard">
+          <div class="form-container sign-up-container">
+            <form id="userRegisterForm" data-role="user" data-action="register">
+              <h2>Đăng ký</h2>
+              <p class="helper">Tạo tài khoản khách hàng mới</p>
+              <label>
+                <span>Tên đăng nhập</span>
+                <input
+                  type="text"
+                  name="username"
+                  placeholder="vd: trankien"
+                  required
+                />
+              </label>
+              <label>
+                <span>Email</span>
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="you@email.com"
+                  required
+                />
+              </label>
+              <label>
+                <span>số điện thoại</span>
+                <input
+                  type="text"
+                  name="phone"
+                  placeholder="số điện thoại"
+                  required
+                />
+              </label>
+              <label>
+                <span>Mật khẩu</span>
+                <input
+                  type="password"
+                  name="password"
+                  placeholder="Tối thiểu 6 ký tự"
+                  minlength="6"
+                  required
+                />
+              </label>
+              <label>Nhập lại mật khẩu</label>
+              <input
+                type="password"
+                name="password"
+                placeholder="nhập lại mật khẩu"
+                required
+              />
+            </label>
+              <button type="submit" class="primary">Đăng ký</button>
+              <div class="social-row" aria-label="Đăng ký với mạng xã hội">
+                <button type="button" class="social ghost">G</button>
+                <button type="button" class="social ghost">f</button>
+                <button type="button" class="social ghost">in</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="form-container sign-in-container">
+            <form id="userLoginForm" data-role="user" data-action="login">
+              <h2>Đăng nhập</h2>
+              <p class="helper">Truy cập trang khách hàng</p>
+              <label>
+                <span>Tên đăng nhập hoặc Email</span>
+                <input
+                  type="text"
+                  name="identifier"
+                  placeholder="Tên hoặc email"
+                  required
+                />
+              </label>
+
+              <label>
+                <span>Mật khẩu</span>
+                <input
+                  type="password"
+                  name="password"
+                  placeholder="••••••••"
+                  minlength="6"
+                  required
+                />
+              </label>
+              <div class="row-between">
+                <label class="remember">
+                  <input type="checkbox" name="remember" />
+                  Ghi nhớ tôi
+                </label>
+                <a href="#" class="link">Quên mật khẩu?</a>
+              </div>
+              <button type="submit" class="primary">Đăng nhập</button>
+              <p class="alt-text">hoặc đăng nhập với</p>
+              <div class="social-row">
+                <button type="button" class="social">G</button>
+                <button type="button" class="social">f</button>
+                <button type="button" class="social">in</button>
+              </div>
+              <p class="alt-text">
+                Quản trị viên?
+                <a class="link" href="/admin.html">Đăng nhập tại đây</a>
+              </p>
+            </form>
+          </div>
+
+          <div class="overlay-container">
+            <div class="overlay">
+              <div class="overlay-panel overlay-left">
+                <h3>Chào mừng trở lại!</h3>
+                <p>Đã có tài khoản? Đăng nhập để tiếp tục mua sắm.</p>
+                <button class="ghost" data-switch="login">Đăng nhập</button>
+              </div>
+              <div class="overlay-panel overlay-right">
+                <h3>Xin chào!</h3>
+                <p>Chưa có tài khoản? Tạo mới trong vài giây.</p>
+                <button class="ghost" data-switch="register">Đăng ký</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <p class="feedback" id="feedback" aria-live="polite"></p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
